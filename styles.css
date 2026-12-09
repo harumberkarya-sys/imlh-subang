@@ -2712,6 +2712,9 @@ h1, h2, h3, h4, h5, h6 {
         width: 100%;
         text-align: center;
         padding: 1.2rem 1.4rem 1.6rem;
+        max-height: calc(100vh - 72px);
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
         border: none;
         border-radius: 0;
         border-bottom: 1px solid rgba(46, 58, 140, 0.08);
@@ -2805,7 +2808,9 @@ h1, h2, h3, h4, h5, h6 {
     }
 
     .has-dropdown.open .dropdown-menu {
-        max-height: 420px;
+        max-height: 65vh;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
         opacity: 1;
         visibility: visible;
         transform: translateY(0);
@@ -3261,9 +3266,89 @@ h1, h2, h3, h4, h5, h6 {
         font-size: 1.1rem;
     }
 
+    .advantages-grid,
+    .vision-mission,
+    .educators-grid {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 1rem !important;
+    }
+
     .vision-mission {
-        grid-template-columns: 1fr !important;
-        gap: 2rem !important;
+        gap: 1.2rem !important;
+    }
+
+    .advantage-card {
+        padding: 1.2rem 0.8rem;
+    }
+
+    .advantage-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 1.1rem;
+        margin-bottom: 0.7rem;
+    }
+
+    .advantage-card h4 {
+        font-size: 0.8rem;
+        margin-bottom: 0.4rem;
+    }
+
+    .advantage-card p {
+        font-size: 0.68rem;
+        line-height: 1.4;
+    }
+
+    .advantages-grid .advantage-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .vision-card,
+    .mission-card {
+        padding: 1.4rem 1rem;
+    }
+
+    .vision-icon,
+    .mission-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.3rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .vision-card h3,
+    .mission-card h3 {
+        font-size: 0.95rem;
+        margin-bottom: 0.6rem;
+    }
+
+    .vision-card p,
+    .mission-card p,
+    .mission-card li {
+        font-size: 0.72rem;
+        line-height: 1.45;
+    }
+
+    .educator-card {
+        padding: 1.4rem 0.9rem;
+    }
+
+    .educator-avatar {
+        width: 64px;
+        height: 64px;
+        font-size: 1.6rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .educator-card h3 {
+        font-size: 0.9rem;
+    }
+
+    .educator-card > p {
+        font-size: 0.72rem;
+    }
+
+    .educator-bio p {
+        font-size: 0.68rem;
     }
 
     .page-grid {
