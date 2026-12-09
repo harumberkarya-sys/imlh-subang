@@ -2884,7 +2884,29 @@ h1, h2, h3, h4, h5, h6 {
 @media (max-width: 768px) {
 
     .nav-container {
-        padding: 0 20px;
+        padding: 0 16px;
+    }
+
+    .nav-logo {
+        gap: 6px;
+        margin-left: -10px;
+        min-width: 0;
+    }
+
+    .logo {
+        height: 34px;
+    }
+
+    .logo-text {
+        font-size: 0.72rem;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 130px;
+    }
+
+    .logo-text small {
+        font-size: 0.58rem;
     }
 
     .hero {
@@ -3160,6 +3182,25 @@ h1, h2, h3, h4, h5, h6 {
 @media (max-width: 480px) {
     .container {
         padding: 0 16px;
+    }
+
+    .logo {
+        height: 30px;
+    }
+
+    .logo-text {
+        font-size: 0.65rem;
+        max-width: 90px;
+    }
+
+    .logo-text small {
+        font-size: 0.55rem;
+    }
+
+    .nav-container > .cta-button,
+    .nav-right .cta-button {
+        padding: 8px 12px;
+        font-size: 0.72rem;
     }
 
     .hero-title {
